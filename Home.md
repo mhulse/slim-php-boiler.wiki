@@ -11,7 +11,7 @@ $ cd project/directory/
 Download the code from this repo:
 
 ```
-$ bash <(curl -sL https://git.io/vXdz0)
+$ bash <(curl -sL https://git.io/v1ITb)
 ```
 
 ### Install Composer
