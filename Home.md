@@ -1,3 +1,7 @@
+## Tips
+
+Random development tips and notes.
+
 ### Autoload app files
 
 When a new file is created in the [`app/`](app/) directory, for example, it should be automatically loaded into our app.
