@@ -1,8 +1,6 @@
-## Tips
-
 Random development tips and notes.
 
-### Autoload app files
+## Autoload app files
 
 When a new file is created in the [`app/`](app/) directory, for example, it should be automatically loaded into our app.
 
@@ -27,7 +25,7 @@ $ php composer.phar dump-autoload -o
 Generating optimized autoload files
 ```
 
-### Rules and exceptions
+## Rules and exceptions
 
 We are using the [Respect library](https://github.com/Respect/Validation) for validation.
 
