@@ -47,6 +47,30 @@ When you need to add a new validation rule, follow these steps:
 1. Create a new related rule exception in `App\Validation\Exceptions`
 1. Apply rule to controller logic
 
+## Version Control
+
+If you are setting up your project’s repo for the first time …
+
+Create a new repository on GitHub, or Bitbucket, and copy the “remote repository URL”:
+
+* **GitHub:** `git@github.com:user/repo.git`
+* **Bitbucket:** `git@bitbucket.org:user/repo.git`
+
+```bash
+$ git add --all
+$ git commit -am 'Hello world!'
+$ git remote add origin git@name.tld:user/repo.git
+$ git push -u origin master
+```
+
+All future changes can be managed using these commands:
+
+```bash
+$ git add --all
+$ git commit -am 'Commit description'
+$ git push
+```
+
 ## Links
 
 * [Composer Dependency Manager for PHP](https://getcomposer.org/)
