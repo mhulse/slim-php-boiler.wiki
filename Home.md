@@ -52,12 +52,15 @@ If you are setting up your project’s repo for the first time …
 Create a new repository on GitHub, or Bitbucket, and copy the “remote repository URL”:
 
 * **GitHub:** `git@github.com:user/repo.git`
-* **Bitbucket:** `git@bitbucket.org:user/repo.git`
+* **Bitbucket:** `ssh://git@bitbucket.org/user/repo.git`
 
 ```bash
 $ git add --all
 $ git commit -am 'Hello world!'
-$ git remote add origin git@name.tld:user/repo.git
+# If using GitHub:
+$ git remote add origin git@github.com:user/repo.git
+# If using Bitbucket:
+$ git remote add origin ssh://git@bitbucket.org/user/repo.git
 $ git push -u origin master
 ```
 
